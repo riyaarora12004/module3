@@ -1,0 +1,25 @@
+/* Basic Styling */
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  margin-bottom: 0;
+  border-radius: 0;
+  border: none;
+  background-color: #ccc;
+}
+
+/* Menu section background */
+.menu-section {
+  background-color: #b3b3b3;
+  padding: 20px;
+  margin-bottom: 20px;
+  height: 1000px; /* Makes the section tall for scrolling */
+}
+
+/* Mobile menu full width */
+.navbar-collapse ul {
+  background-color: #eee;
+}
